@@ -1,0 +1,31 @@
+{
+  "OPEN_CHROME": {
+    "utterances": [
+      "open chrome",
+      "open browser",
+      "start internet",
+      "launch browser",
+      "go to internet"
+    ],
+    "risk_level": "low"
+  },
+
+  "OPEN_CALCULATOR": {
+    "utterances": [
+      "open calculator",
+      "start calculator",
+      "calc",
+      "do calculation"
+    ],
+    "risk_level": "low"
+  },
+
+  "EXIT": {
+    "utterances": [
+      "exit",
+      "quit",
+      "stop assistant"
+    ],
+    "risk_level": "medium"
+  }
+}

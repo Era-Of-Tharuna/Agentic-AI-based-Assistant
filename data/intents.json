@@ -1,0 +1,7 @@
+{
+  "OPEN_CHROME": ["chrome", "browser"],
+  "OPEN_CALCULATOR": ["calculator", "calc"],
+  "GET_TIME": ["time", "clock"],
+  "EXIT": ["exit", "quit", "stop"]
+}
+

@@ -1,0 +1,5 @@
+{
+  "CONFIRM": ["yes", "yeah", "okay", "sure"],
+  "CANCEL": ["no", "stop", "cancel"],
+  "REPEAT": ["repeat", "again", "do it again"]
+}

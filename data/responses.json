@@ -1,0 +1,18 @@
+{
+  "OPEN_CHROME": [
+    "I have opened the browser for you. Let me know what you would like to do next.",
+    "The browser is ready. You can ask me to search for something."
+  ],
+  "OPEN_CALCULATOR": [
+    "The calculator is now open.",
+    "Calculator is ready whenever you are."
+  ],
+  "GET_TIME": [
+    "Let me tell you the current time.",
+    "Here is the time right now."
+  ],
+  "UNKNOWN": [
+    "I am not completely sure what you meant. Could you please say it again?",
+    "Sorry, I did not understand that clearly. Can you repeat?"
+  ]
+}

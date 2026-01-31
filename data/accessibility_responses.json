@@ -1,0 +1,17 @@
+{
+  "low_risk": {
+    "confirmation": [
+      "Okay, I am doing that now.",
+      "Sure, proceeding."
+    ]
+  },
+  "medium_risk": {
+    "confirmation": [
+      "This action will stop the assistant. Do you want to continue?"
+    ]
+  },
+  "clarification": [
+    "I am not fully sure. Could you please repeat?",
+    "Can you confirm what you want me to do?"
+  ]
+}
